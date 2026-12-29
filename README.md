@@ -42,4 +42,4 @@ Installable Progressive Web App for tracking a crypto portfolio: live CoinGecko 
 ## 📫 Connect
 
 - GitHub: [@adriands95](https://github.com/adriands95)
-- LinkedIn: [Adrian De Solo](https://www.linkedin.com/in/adrian-de-solo-4bb710247)
+- LinkedIn: [Adrian de Solo](https://www.linkedin.com/in/adrian-de-solo-4bb710247)
