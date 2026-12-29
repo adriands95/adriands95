@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Adrian 👋
 
-<!--
-**adriands95/adriands95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring IT / Cybersecurity professional** with an **A.S. in Computer Engineering**. I build hands-on home labs that simulate real enterprise environments — Windows domain administration, Linux server management, and help-desk infrastructure — and document every step so the work speaks for itself.
 
-Here are some ideas to get you started:
+## 🔭 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🖥️ [Active Directory Home Lab](https://github.com/adriands95/Active-Directory-Home-Lab)
+A virtualized enterprise Windows domain built from scratch: Windows Server 2019 domain controller, AD DS, DNS, DHCP, RRAS, PowerShell-automated user creation, domain-joined Windows 10 client, password & account lockout policy, and Group Policy restrictions.
+
+**Skills:** Active Directory • Windows Server • DNS • DHCP • Group Policy • PowerShell • VirtualBox
+
+### 🎫 [osTicket Homelab](https://github.com/adriands95/osticket-homelab)
+A fully self-hosted IT help-desk ticketing system on Ubuntu Server with a manual LAMP stack install — no Docker, on purpose. Includes MySQL hardening, a least-privilege database user, role-based agent access, and the complete ticket lifecycle.
+
+**Skills:** Linux Administration • Ubuntu Server • Apache • MySQL • PHP • SSH • Networking
+
+## 🛠️ Technical Skills
+
+- **Systems:** Windows Server 2019, Windows 10, Ubuntu Server
+- **Identity & Access:** Active Directory, ADUC, Group Policy (GPO), password/account lockout policy
+- **Networking:** DNS, DHCP, RRAS, NAT, port forwarding, static IP configuration
+- **Scripting:** PowerShell (user provisioning automation), Bash
+- **Virtualization:** Oracle VirtualBox
+- **Web & Database:** Apache, MySQL, PHP, LAMP stack deployment & hardening
+- **IT Support:** osTicket help-desk administration, ticket lifecycle management
+
+## 🌱 Currently
+
+- Building toward an entry-level **IT support / cybersecurity** role
+- Expanding my home lab with security-focused projects
+
+## 📫 Connect
+
+- GitHub: [@adriands95](https://github.com/adriands95)
