@@ -14,6 +14,11 @@ A fully self-hosted IT help-desk ticketing system on Ubuntu Server with a manual
 
 **Skills:** Linux Administration • Ubuntu Server • Apache • MySQL • PHP • SSH • Networking
 
+### ⚡ [PowerShell AD Toolkit](https://github.com/adriands95/powershell-ad-toolkit)
+Six PowerShell scripts for everyday Active Directory administration: bulk user creation from CSV, stale account reporting and cleanup with audit logging, password expiry reports, lockout checks, and group membership exports for access reviews.
+
+**Skills:** PowerShell • Active Directory Automation • Identity Lifecycle Management • Account Security Hygiene
+
 ## 🛠️ Technical Skills
 
 - **Systems:** Windows Server 2019, Windows 10, Ubuntu Server
