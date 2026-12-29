@@ -19,6 +19,11 @@ Six PowerShell scripts for everyday Active Directory administration: bulk user c
 
 **Skills:** PowerShell • Active Directory Automation • Identity Lifecycle Management • Account Security Hygiene
 
+### 📈 [Crypto Dashboard PWA](https://github.com/adriands95/crypto-dashboard-pwa)
+Installable Progressive Web App for tracking a crypto portfolio: live CoinGecko prices, portfolio value at all-time highs, and a "Moonshot Radar" ranking the top 125 coins by upside to ATH. Holdings stored on-device only.
+
+**Skills:** Progressive Web Apps • JavaScript • REST API Integration • Offline Caching • Mobile-First UI
+
 ## 🛠️ Technical Skills
 
 - **Systems:** Windows Server 2019, Windows 10, Ubuntu Server
