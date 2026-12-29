@@ -32,3 +32,4 @@ A fully self-hosted IT help-desk ticketing system on Ubuntu Server with a manual
 ## 📫 Connect
 
 - GitHub: [@adriands95](https://github.com/adriands95)
+- LinkedIn: [Adrian De Solo](https://www.linkedin.com/in/adrian-de-solo-4bb710247)
