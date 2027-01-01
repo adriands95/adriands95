@@ -1,6 +1,6 @@
 # Hi, I'm Adrian 👋
 
-**Aspiring IT / Cybersecurity professional** with an **A.S. in Computer Engineering**. I build hands-on home labs that practice real IT support scenarios — Windows domain administration, Linux server management, and help-desk infrastructure — and document what I build as I go.
+**Aspiring IT / Cybersecurity professional** with an **A.S. in Computer Programming and Analysis**. I build hands-on home labs that practice real IT support scenarios — Windows domain administration, Linux server management, and help-desk infrastructure — and document what I build as I go.
 
 ## 🔭 Featured Projects
 
